@@ -31,6 +31,10 @@ para expandir la memoria utiliza diskgenius: https://www.diskgenius.com/
 * **Comunidad de soporte técnico en Telegram:** https://t.me/RescateDigital
 * **Contacto comercial:** rescate.digital.contacto@gmail.com
 
+* ## Video tutorial del proceso y expansión de memoria
+Mira el paso a paso completo en el canal **Rescate Digital** (incluyendo el procedimiento de restauración, visibilidad de carpetas y gestión/expansión de memoria):
+* ▶️ **Ver tutorial en YouTube:** [https://youtu.be/Q3Rl1-bPy-A]
+
 ---
 
 ⚠️ **Aviso legal:** Este repositorio tiene fines exclusivamente educativos y de soporte técnico para la restauración de sistemas operativos y gestión de particiones en hardware propio. El archivo proporcionado **no contiene ROMs, BIOS comerciales ni material protegido por derechos de autor**. Cada usuario es responsable de utilizar sus propias copias de seguridad legítimas.
