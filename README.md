@@ -33,7 +33,7 @@ para expandir la memoria utiliza diskgenius: https://www.diskgenius.com/
 
 * ## Video tutorial del proceso y expansión de memoria
 Mira el paso a paso completo en el canal **Rescate Digital** (incluyendo el procedimiento de restauración, visibilidad de carpetas y gestión/expansión de memoria):
-* ▶️ **Ver tutorial en YouTube:** [https://youtu.be/Q3Rl1-bPy-A]
+* ▶️ **Ver tutorial en YouTube:** [https://youtu.be/auFiU8C2OH4]
 
 ---
 
